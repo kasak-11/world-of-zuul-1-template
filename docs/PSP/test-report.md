@@ -7,9 +7,9 @@
 | 操作系统 | Windows 11 |
 | JDK | OpenJDK 17.0.16 |
 | 测试框架 | JUnit Jupiter 5.12.2 |
-| 构建工具 | Maven 3.9+（CI）/ JUnit Platform Launcher（本地验证） |
+| 构建工具 | Apache Maven 3.9.9 |
 | 测试日期 | 2026-12-08 |
-| 测试命令 | `mvn test` 或本地 JUnit Platform Launcher |
+| 测试命令 | `mvn clean test` |
 
 ## 2. 测试策略
 

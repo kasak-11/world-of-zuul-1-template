@@ -590,14 +590,18 @@ void rejectsOverweightItem() {
 
 ### 8.1 分支与提交
 
-开发采用简化的 GitHub Flow：
+开发采用简化的 GitHub Flow。核心功能在 `master` 上按“领域模型 → 命令层 → 游戏流程”
+小步提交；最终文档审查使用 `docs/final-review` 分支，完成后通过 `--no-ff` 合并，
+保留分支与合并痕迹：
 
 ```text
 master
-  ├── feature/core-gameplay   命令模式、领域模型、五项功能
-  ├── test/unit-and-integration 55 个测试
-  ├── build/maven-ci          Maven 与 GitHub Actions
-  └── docs/report             UML、PSP、报告
+  ├── feat: 重构命令分发并实现五项游戏功能
+  ├── test: 增加 55 个 JUnit 5 单元与集成测试
+  ├── build: 配置 Maven 构建和 GitHub Actions
+  ├── docs: 完成 UML、PSP 记录与实训报告
+  └── docs/final-review ──┐
+                          └── merge: 合并最终文档审查
 ```
 
 提交信息采用 Conventional Commits：
