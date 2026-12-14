@@ -5,10 +5,10 @@
 | 项目 | 值 |
 | --- | --- |
 | 操作系统 | Windows 11 |
-| JDK | OpenJDK 17.0.16 |
+| JDK | OpenJDK 25.0.2 |
 | 测试框架 | JUnit Jupiter 5.12.2 |
 | 构建工具 | Apache Maven 3.9.9 |
-| 测试日期 | 2026-12-08 |
+| 测试日期 | 2026-12-14 |
 | 测试命令 | `mvn clean test` |
 
 ## 2. 测试策略

@@ -37,7 +37,7 @@ Javadoc、单元测试、持续集成和 PSP 过程记录。
 
 ## 构建与运行
 
-要求：JDK 17、Maven 3.9+。
+要求：JDK 25、Maven 3.9+。
 
 ```bash
 mvn clean test
