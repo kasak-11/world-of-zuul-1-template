@@ -3,12 +3,14 @@
 软件工程实践一（2026 秋季）个人项目。本仓库在课程模板
 [world-of-zuul-1-template](https://github.com/wutaise/world-of-zuul-1-template) 的基础上，
 完成了命令模式重构、物品与背包、返回栈、传送房间、魔法饼干等五项功能扩充，并补充了
-Javadoc、单元测试、持续集成和 PSP 过程记录。
+Javadoc、单元测试和持续集成。
 
 - 作者：胡奕（学号 1024005219）
 - 课程：软件工程实践 1（2026 秋季）
 - 版本：v2.0.0
-- 详细报告：[REPORT.md](REPORT.md)
+- 开发语言：Java 25
+- 构建工具：Maven 3.9+
+- 课程报告：单独提交的 Word 文档
 
 ## 功能概览
 
@@ -45,8 +47,18 @@ mvn package
 java -jar target/world-of-zuul-2.0.0.jar
 ```
 
-也可以在 IntelliJ IDEA 中直接运行
+也可以在 IntelliJ IDEA 或 VS Code 中直接运行
 `src/main/java/cn/edu/whut/sept/zuul/Main.java`。
+
+游戏启动后，在终端输入命令，例如：
+
+```text
+go south
+take cookie
+eat cookie
+items
+quit
+```
 
 ## 测试
 
@@ -66,12 +78,9 @@ GitHub Actions 会在每次 push 和 pull request 时执行 `mvn clean verify`�
 .
 ├── src/main/java/cn/edu/whut/sept/zuul/   # 游戏源代码
 ├── src/test/java/cn/edu/whut/sept/zuul/   # JUnit 5 测试
-├── docs/
-│   ├── design/                            # 架构与 UML 说明
-│   └── PSP/                               # PSP 计划、时间、缺陷、规模与测试记录
 ├── .github/workflows/build.yml            # GitHub Actions 持续集成
-├── REPORT.md                              # 课程实训报告
-└── pom.xml                                # Maven 构建配置
+├── pom.xml                                # Maven 构建配置
+└── README.md                              # 项目说明
 ```
 
 ## 设计说明
@@ -86,8 +95,6 @@ GitHub Actions 会在每次 push 和 pull request 时执行 `mvn clean verify`�
 - `Player`：位置、背包和负重；
 - `Main`：程序入口。
 
-完整的 UML 类图、时序说明和设计决策见 [docs/design/architecture.md](docs/design/architecture.md)。
-
 ## 编码规范
 
 - 所有包、公开类、接口、枚举、公开方法、参数和返回值均使用 Javadoc 注释；
@@ -96,16 +103,13 @@ GitHub Actions 会在每次 push 和 pull request 时执行 `mvn clean verify`�
 - 通过构造参数注入 `Scanner`、`PrintStream` 和 `Random`，保证可测试性；
 - 测试命名采用“行为 + 预期”的描述方式，并使用 `@DisplayName` 标注中文场景。
 
-## PSP 与过程记录
+## 版本管理
 
-- [PSP 计划](docs/PSP/plan.md)
-- [时间记录](docs/PSP/time-log.csv)
-- [缺陷记录](docs/PSP/defect-log.csv)
-- [规模记录](docs/PSP/size-log.csv)
-- [测试报告](docs/PSP/test-report.md)
-- [Git 工作流](docs/git-workflow.md)
+- `master`：稳定分支；
+- 功能与文档通过独立提交记录；
+- 版本标签：`v0.1.0`、`v0.5.0`、`v1.0.0`。
 
 ## 学术诚信
 
-本项目按照课程要求由个人独立完成。模板来源、参考文档和外部工具均在报告与提交说明中注明；
-所有功能实现、测试与文档均可在 Git 提交历史中追溯。
+本项目按照课程要求由个人独立完成。模板来源、参考文档和外部工具均在提交说明中注明；
+所有功能实现、测试与版本变更均可在 Git 提交历史中追溯。

@@ -1,6 +1,0 @@
-id,date,phase,description,type,severity,root_cause,fix,status,fix_minutes
-D-001,2026-12-08,测试,欢迎测试错误地期望启动时输出帮助命令,测试缺陷,低,测试用例把 help 的输出当成欢迎语的一部分,将脚本改为先输入 help 再 quit,已关闭,5
-D-002,2026-12-08,测试,传送集成测试期望房间描述为 "a computing admin office",测试缺陷,低,测试期望值与实际地图描述 "the computing admin office" 不一致,修正断言文本,已关闭,3
-D-003,2026-12-08,设计,原 Game.processCommand 使用 if-else 链分派命令,设计缺陷,中,命令解析与业务执行耦合，新增命令需修改分发方法,引入 CommandWord 枚举与 EnumMap 命令处理器,已关闭,30
-D-004,2026-12-08,设计,Room 只能保存出口，无法容纳物品,设计缺陷,中,原模板功能范围最小化,增加物品列表、增删查和总重量计算,已关闭,20
-D-005,2026-12-08,设计,没有 Player，无法表达背包和负重约束,设计缺陷,中,原模板只保存 currentRoom,新增 Player 领域类并迁移位置状态,已关闭,25

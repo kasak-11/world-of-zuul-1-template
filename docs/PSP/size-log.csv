@@ -1,9 +1,0 @@
-artifact,files,lines,notes
-主程序 Java 源文件,11,1031,src/main/java
-测试 Java 源文件,9,719,8 个测试类 + 1 个测试辅助类
-JUnit 测试方法,8,55,含 2 个端到端测试
-Maven 配置,1,69,pom.xml
-GitHub Actions,1,36,build.yml
-设计文档,1,,docs/design/architecture.md
-PSP 文档,5,,计划/时间/缺陷/规模/测试报告
-实训报告,1,,REPORT.md
